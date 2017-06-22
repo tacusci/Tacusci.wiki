@@ -1,4 +1,4 @@
-# Tacusci User Manual
+# About Tacusci v1.0.0
 * Why did you write it (or didn't use an existing solution)?
 
 I created this yet another CMS solution as I wanted a CMS that I knew I would actually want to use
