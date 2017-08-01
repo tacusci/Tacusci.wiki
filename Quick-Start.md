@@ -2,7 +2,9 @@
 
 Execution command:
 
-java -jar tacuscivX.X.X.jar --username **db user username** --password **db user password**
+Tacusci needs to be given the database username and password at run time.
+
+java -jar tacuscivX.X.X.jar --username **username** --password **password**
 
 Additional Option flags:
 
