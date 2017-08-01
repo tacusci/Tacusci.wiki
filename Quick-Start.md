@@ -8,7 +8,7 @@ java -jar tacuscivX.X.X.jar --username **username** --password **password**
 
 Additional Option flags:
 
---debug, --disable-debug-output
+--debug --disable-debug-output
 
 # Behaviour:
 
