@@ -1,8 +1,8 @@
 # Usage:
 
-Execution command:
-
 Tacusci needs to be given the database username and password at run time.
+
+Execution command:
 
 java -jar tacuscivX.X.X.jar --username **username** --password **password**
 
