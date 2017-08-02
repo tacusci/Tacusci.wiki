@@ -1,6 +1,6 @@
 This is a list of all of the settings that you can currently change, their default values, and their respective effects. Some properties have no default value at all.
 
-**server-address**=localhost
+**server-address**=localhost  
 
 **port**=1025
 
