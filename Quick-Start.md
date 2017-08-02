@@ -8,7 +8,13 @@ java -jar tacuscivX.X.X.jar --username **username** --password **password**
 
 Additional Option flags:
 
---debug --disable-debug-output
+**--debug**
+
+The debug option flag forces Tacusci to run in debug mode. This will result in the console output to include all debug messages. It also auto logs you in as the root admin account but only if you are viewing the pages locally/as localhost.
+
+**--disable-debug-output**
+
+The disable debug output option flag just allows you to run in debug mode but suppresses outputting all of the debug messages.
 
 # Behaviour:
 
