@@ -26,6 +26,6 @@ Username: **admin_tacusci**
 
 Password: **Password1234!**
 
-If you would like to change the username or password you can change these in the properties file. If the root username does not meet the validation rules for a username or it is already in use by another user it will just change back to the default username. At the same time, any other user accounts created cannot use the default admin username even if it is not being used at the time.
+If you would like to change the username or password you can change these in the properties file. If the root username does not meet the validation rules for a username or it is already in use by another user it will just change back to the default username. At the same time, any other user accounts created cannot use the default admin username even if the current username for the default admin user is different.
 
 When you manually change the password in the properties file it replaces it with CRYPT(**HASH**) so that it is no longer plain text.
