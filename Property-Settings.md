@@ -15,3 +15,43 @@ This is a list of all of the settings that you can currently change, their defau
 - **root-password**=Password1234! in its encrypted form
 
 - **root-email**=
+
+- **color-theme**=dark (can change it to light)
+
+- **max-threads**=
+
+- **min-threads**=
+
+- **thread-idle-timeout**=
+
+- **session-idle-timeout**=
+
+- **log-file**=tacusci.log
+
+- **smtp-server-host**=
+
+- **smtp-server-port**=
+
+- **smtp-account-username**=
+
+- **smtp-account-password**=
+
+- **smtp-use-ttls**
+
+- **page-title**=
+
+- **static-asset-folder**=
+
+- **response-pages-folder**=
+
+- **page-title-divider**=
+
+- **robots-file**=
+
+- **reset-password-authhash-timeout-seconds**=
+
+- **reset-password-from-address**=
+
+- **reset-password-email-subject**=
+
+- **reset-password-email-content-file**=
