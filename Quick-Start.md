@@ -25,3 +25,7 @@ The default username password for the root admin account are:
 Username: **admin_tacusci**
 
 Password: **Password1234!**
+
+If you would like to change the username or password you can change these in the properties file. If the root username does not meet the validation rules for a username or it is in use it will just change back to the default username.
+
+When you manually change the password in the properties file it replaces it with CRYPT(**HASH**) so that it is no longer plain text.
