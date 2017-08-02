@@ -22,5 +22,6 @@ When Tacusci has been executed for the first time it auto generates a tacusci.pr
 
 The default username password for the root admin account are:
 
-Username **admin_tacusci**
+Username: **admin_tacusci**
+
 Password: **Password1234!**
