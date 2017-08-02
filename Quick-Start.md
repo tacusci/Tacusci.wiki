@@ -16,6 +16,11 @@ The debug option flag forces Tacusci to run in debug mode. This will result in t
 
 The disable debug output option flag just allows you to run in debug mode but suppresses outputting all of the debug messages.
 
-# Behaviour:
+# Startup Behaviour:
 
 When Tacusci has been executed for the first time it auto generates a tacusci.properties file with the required default setting values, it then uses these default values.
+
+The default username password for the root admin account are:
+
+Username **admin_tacusci**
+Password: **Password1234!**
