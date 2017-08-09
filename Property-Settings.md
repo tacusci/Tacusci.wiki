@@ -55,3 +55,5 @@ This is a list of all of the settings that you can currently change, their defau
 - **reset-password-email-subject**=
 
 - **reset-password-email-content-file**=
+
+![Login Form](/images/LoginForm.PNG)
