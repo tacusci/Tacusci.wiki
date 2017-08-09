@@ -1,3 +1,3 @@
-# Login
+# Login Form
 
-[[images/LoginForm.png]]
+![Login Form](images/LoginForm.PNG)
